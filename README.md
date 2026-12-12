@@ -15,6 +15,7 @@ What happened:
 Please do not treat anything on that site as coming from me.
 
 I am doing my own research on this organization and will make my own decision about it.
+This does **not** mean I will join them.
 
 **声明时间：2026-12-13 02:04（东京时间，UTC+9）**
 
@@ -28,5 +29,6 @@ I am doing my own research on this organization and will make my own decision ab
 该网站上的任何内容都不代表我本人。
 
 我会自行调查这家机构，并自己作出判断。
+这**不代表**我会加入他们。
 
 — Charlie Huang

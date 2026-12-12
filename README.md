@@ -31,4 +31,10 @@ This does **not** mean I will join them.
 我会自行调查这家机构，并自己作出判断。
 这**不代表**我会加入他们。
 
+## Status / 近况
+
+I will be going back to China for a while. I have my own plans.
+
+我会回中国一段时间，我有自己的计划。
+
 — Charlie Huang

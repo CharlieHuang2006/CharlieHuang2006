@@ -19,6 +19,15 @@ In my view, building a profile of someone without asking, and then inviting them
 "claim" it, is not an honest way to invite people into a community. If you get the same
 email, think before you click "claim".
 
+If you really want me to join, show me the substance first:
+- What are you building, and what problem does it solve?
+- Which customers do you serve?
+- What is your real revenue, and what does it cost?
+- A few member profiles with links I can check myself.
+
+Give me a real reason, and I will give you a real answer. Big totals and an
+"invite-only" label are not a reason.
+
 I am doing my own research on this organization and will make my own decision about it.
 This does **not** mean I will join them.
 
@@ -36,6 +45,14 @@ This does **not** mean I will join them.
 
 我认为，不经本人同意就替人建好主页、再邀请对方去"认领"，不是真诚邀请别人加入社区的方式。
 如果你也收到同样的邮件，点"认领"之前请先想一想。
+
+如果真心希望我加入，请先拿出实质内容：
+- 你们在做什么，解决什么问题？
+- 服务的是哪些客户？
+- 真实的收入是多少，成本是多少？
+- 给几个我能自己点开核实的成员主页链接。
+
+给我一个真实的理由，我会给你一个真实的答复。漂亮的总数字和"仅限邀请"的标签不算理由。
 
 我会自行调查这家机构，并自己作出判断。
 这**不代表**我会加入他们。

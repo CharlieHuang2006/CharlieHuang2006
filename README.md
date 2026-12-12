@@ -14,6 +14,8 @@ What happened:
 
 Please do not treat anything on that site as coming from me.
 
+I am doing my own research on this organization and will make my own decision about it.
+
 **声明时间：2026-12-13 02:04（东京时间，UTC+9）**
 
 本人与 AI Lounge（lounge.ai）**毫无任何关系**。
@@ -24,5 +26,7 @@ Please do not treat anything on that site as coming from me.
 - lounge.ai 上任何以我或我的仓库（Radbot、argus-loop、tiny-team）名义出现的内容，均为其**未经本人许可**自行生成。
 
 该网站上的任何内容都不代表我本人。
+
+我会自行调查这家机构，并自己作出判断。
 
 — Charlie Huang
